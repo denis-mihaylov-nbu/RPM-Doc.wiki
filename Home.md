@@ -34,12 +34,12 @@ Username<br>
 Pass<br>
 Email<br>
 ### Permission:
-1.Candidates admin
-2.Kanban administrator
-3.Kanban process admin
-4.Kanban viewer
-5.Statistics viewer
-6.User administrator
+1.Candidates admin<br>
+2.Kanban administrator<br>
+3.Kanban process admin<br>
+4.Kanban viewer<br>
+5.Statistics viewer<br>
+6.User administrator<br>
 
-- Email notification when work required
-- notification email address specifically
+- Email notification when work required<br>
+- notification email address specifically<br>
