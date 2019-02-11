@@ -21,9 +21,9 @@ Position<br>
 Update date<br>
 Interview date (if aplicable)<br>
 
-### import all candidate info
-### kanban process history
-### canidate removal statistics
+- import all candidate info
+- kanban process history
+- canidate removal statistics
 
 ***
 
@@ -41,5 +41,5 @@ Email<br>
 5.Statistics viewer
 6.User administrator
 
-### Email notification when work required
-### notification email address specifically
+- Email notification when work required
+- notification email address specifically
